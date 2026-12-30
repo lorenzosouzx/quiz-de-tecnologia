@@ -1,8 +1,8 @@
 # Fontes da revisão das perguntas
 
-Referências efetivamente consultadas na revisão técnica. Os links são externos e servem para estudo e conferência; o aplicativo não os acessa durante a execução. A lista não atribui uma fonte individual a cada uma das 35 perguntas.
+Referências usadas na revisão técnica das perguntas. Os links são externos e servem para estudo e conferência; o aplicativo não os acessa durante a execução.
 
-A numeração identifica a pergunta dentro do tema. Veja o [README](README.md) e o [roteiro de testes](TESTES.md).
+A numeração identifica a pergunta dentro do tema. Veja o [README](README.md) e o [plano de testes](TESTES.md).
 
 ## Front-end
 
@@ -34,7 +34,7 @@ A numeração identifica a pergunta dentro do tema. Veja o [README](README.md) e
 | Perguntas / conceito | Referência | Uso |
 | --- | --- | --- |
 | 3 — Relacional e NoSQL | [MongoDB — What Is NoSQL?](https://www.mongodb.com/resources/basics/databases/nosql-explained) | Distinguir SQL, linguagem de consulta, dos modelos de banco; incluir documentos, chave-valor e grafos sem afirmar que todo NoSQL é não tabular ou sem estrutura |
-| 2 — Chave primária | [PostgreSQL — Constraints](https://www.postgresql.org/docs/16/ddl-constraints.html) | Referência consultada sobre identificação única; redação e distratores revisados |
+| 2 — Chave primária | [PostgreSQL — Constraints](https://www.postgresql.org/docs/16/ddl-constraints.html) | Identificação única de registros |
 
 ## QA
 
@@ -49,25 +49,13 @@ A numeração identifica a pergunta dentro do tema. Veja o [README](README.md) e
 | --- | --- | --- |
 | 1 — Sentido original de vibe coding | [Andrej Karpathy — Vibe coding MenuGen](https://karpathy.bearblog.dev/vibe-coding-menugen/) | Relato do autor sobre orientar a IA sem escrever diretamente ou acompanhar em detalhe o código |
 
-O [post original no X](https://x.com/karpathy/status/1886192184808149383) foi uma tentativa de consulta, mas seu conteúdo não ficou disponível pela ferramenta. A referência efetivamente utilizada foi o blog do próprio autor.
-
-Na revisão anterior, o distrator sobre aquecimento do computador foi removido por ambiguidade editorial. Na revisão atual, a pergunta 2 passou a apresentar um exemplo concreto de concatenação de entrada em SQL, confirmado na referência da OWASP abaixo.
-
 ## Dados
-
-As cinco perguntas tiveram redação ou alternativas revisadas para reduzir pistas de tamanho e usar distratores plausíveis. A pergunta 4 distingue associação estatística de conclusão causal.
 
 | Perguntas / conceito | Referência | Uso |
 | --- | --- | --- |
 | 4 — Correlação | [NIST — Scatter Plot](https://www.itl.nist.gov/div898/handbook/eda/section3/eda33q.htm) | Associação entre variáveis não comprova causa e efeito |
 
-## Referência da execução local
-
-[Live Server — página oficial da extensão de Ritwick Dey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer): consultada na etapa de documentação para os passos “Open with Live Server”. A extensão é opcional; não é dependência do aplicativo nem fonte das perguntas.
-
-## Referências complementares da revisão de alternativas
-
-Estas fontes foram consultadas para confirmar distinções usadas nos novos distratores; as referências anteriores permanecem acima.
+## Referências complementares
 
 | Tema / pergunta | Referência | Uso |
 | --- | --- | --- |
@@ -80,6 +68,6 @@ Estas fontes foram consultadas para confirmar distinções usadas nos novos dist
 | Vibe Coding e IA 2 | [OWASP — SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) | Concatenação de entrada do usuário na consulta como situação concreta de risco |
 | Vibe Coding e IA 4 | [NIST — Generative AI Profile, AI 600-1, seção 2.2](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) | Confabulação: conteúdo falso apresentado com confiança, incluindo referências inventadas |
 
-## Ajuste educativo de estudo e desafio
+## Execução local
 
-As cinco questões de IA foram reformuladas sem alterar a ordem do gabarito. A questão 2 agora aborda consultas parametrizadas (fonte OWASP acima); a 3 verifica cálculo contra resultados esperados; a 4 aplica a checagem de referências à documentação da versão de uma biblioteca; a 5 exige e-mail válido e compara testes de entradas inválidas com verificações de outras características. As referências anteriores continuam sustentando os conceitos; suas descrições históricas podem usar os enunciados da etapa anterior.
+[Live Server, extensão de Ritwick Dey](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer): opcional, usada para rodar o quiz em servidor local.
